@@ -17,13 +17,14 @@
 | id | integer | not null, primary key |
 | title | string | not null, unique |
 | location | string | not null |
-| time | datetime | not null |
+| datetime | datetime | not null |
 | summary| text | not null |
 | image | text | not null |
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null |
 
-## UserToEvents Table
+
+## Tickets Table
 
 | column name | data type | details |
 | ----------- | --------- | ------- |
