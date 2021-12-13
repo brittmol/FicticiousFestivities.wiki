@@ -1,7 +1,8 @@
 ## Summary
 Ficticious Festivities is an event website inspired by eventbrite. It is designed for all users to explore a variety of events. Logged-in users can create events and get tickets to any individual event. 
 
-![alt](https://imgur.com/a/i8MOdKQ)
+![alt](https://i.imgur.com/fol46tl.png)
+![alt](https://i.imgur.com/gO3RJhg.png)
 
 ## Overall Structure
 ### List of Features
@@ -14,15 +15,20 @@ Ficticious Festivities is an event website inspired by eventbrite. It is designe
   * Create, edit, and delete own event
   * Create and delete ticket to an event
 
+![alt](https://i.imgur.com/5iUq1ji.png)
+![alt](https://i.imgur.com/CXlLtH6.png)
+![alt](https://i.imgur.com/lOQpoHz.png)
+
+
 ### Back-end
 * express
 * sequelize
-* 
+
 ### Front-end
-The app used Pug to design front-end.
-### Libraries used
 * React 
 * Redux
+
+### Libraries used
 * bcryptjs for authorization 
 * express-session for session authentication
 * express-validator
