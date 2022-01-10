@@ -20,6 +20,7 @@
 | datetime | datetime | not null |
 | summary| text | not null |
 | image | text | not null |
+| hostId | integer | not null |
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null |
 
