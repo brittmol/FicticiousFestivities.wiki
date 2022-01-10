@@ -36,3 +36,17 @@
 
 * `userId` references the `Users` Table
 * `eventId` references the `Events` Table
+
+## Comments Table
+
+| column name | data type | details |
+| ----------- | --------- | ------- |
+| id | integer | not null, primary key |
+| comment | text | not null |
+| userId | integer | not null, foreign key |
+| eventId | integer | not null, foreign key |
+| createdAt | datetime | not null |
+| updatedAt | datetime | not null |
+
+* `userId` references the `Users` Table
+* `eventId` references the `Events` Table
