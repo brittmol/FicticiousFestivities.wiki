@@ -18,6 +18,7 @@ Ficticious Festivities is an event website inspired by eventbrite. It is designe
 
 ![alt](https://i.imgur.com/5iUq1ji.png)
 ![alt](https://i.imgur.com/CXlLtH6.png)
+![alt](https://i.imgur.com/nSK1ehw.png)
 ![alt](https://i.imgur.com/lOQpoHz.png)
 
 
