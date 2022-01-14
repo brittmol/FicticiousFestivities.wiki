@@ -14,6 +14,7 @@ Ficticious Festivities is an event website inspired by eventbrite. It is designe
   * View individual events
   * Create, edit, and delete own event
   * Create and delete ticket to an event
+  * Create, edit, and delete own comments to events
 
 ![alt](https://i.imgur.com/5iUq1ji.png)
 ![alt](https://i.imgur.com/CXlLtH6.png)
